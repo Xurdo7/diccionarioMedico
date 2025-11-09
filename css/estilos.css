@@ -1,0 +1,146 @@
+/* ======== ESTILO GLOBAL ======== */
+html,body {
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background-color: #f0f4f8;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+
+main {
+  flex: 1; /* hace que el contenido ocupe todo el espacio disponible */
+}
+
+header.encabezado {
+  text-align: center;
+  padding: 30px 20px;
+  background: linear-gradient(90deg, #0077cc, #00aaff);
+  color: white;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+}
+
+header h1 {
+  margin: 0 0 15px 0;
+  font-size: 2em;
+}
+
+header input[type="text"] {
+  padding: 12px 18px;
+  border-radius: 8px;
+  border: none;
+  width: 90%;
+  max-width: 500px;
+  font-size: 1em;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+/* ======== MENÚ PRINCIPAL ======== */
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+  padding: 20px 60px;
+}
+
+.menu-grid a {
+  display: block;
+  background-color: white;
+  border-radius: 16px;
+  text-align: center;
+  text-decoration: none;
+  color: #0077cc;
+  font-weight: bold;
+  padding: 40px 20px;
+  font-size: 1.2em;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.menu-grid a:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+  background-color: #e6f5ff;
+}
+
+/* ======== RESULTADOS BUSCADOR ======== */
+#resultados-busqueda {
+  max-width: 700px;
+  margin: 0 auto 20px auto;
+  background-color: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+#resultados-busqueda ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+#resultados-busqueda li {
+  padding: 8px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+#resultados-busqueda a {
+  color: #0077cc;
+  text-decoration: none;
+}
+
+#resultados-busqueda a:hover {
+  text-decoration: underline;
+}
+
+/* ======== FOOTER ======== */
+footer {
+  background-color: #0077cc;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+   margin-top: auto;
+}
+
+
+/* ======== BOTÓN REGRESAR ======== */
+.boton-regreso {
+  margin-top: 20px;
+}
+
+.boton-regreso a {
+  display: inline-block;
+  background-color: #0056b3;
+  color: white;
+  text-decoration: none;
+  padding: 12px 24px;
+  border-radius: 25px;
+  font-weight: 500;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.boton-regreso a:hover {
+  background-color: #003d80;
+  transform: translateY(-2px);
+}
+
+/* ======== PRODUCTO ======== */
+.contenedor-producto {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px;
+}
+
+.contenedor-producto img {
+  max-width: 90%;
+  height: auto;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+}

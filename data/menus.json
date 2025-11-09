@@ -1,0 +1,323 @@
+{
+  "menus": [
+    {
+      "id": 1,
+      "nombre": "ANALGÉSICOS NARCÓTICOS OPIODES",
+      "submenus": [
+       { "codigo": "1a", "nombre": "Morfina" },
+       { "codigo": "1b", "nombre": "Meperidina" },
+       { "codigo": "1c", "nombre": "Metadona" },
+       { "codigo": "1d", "nombre": "Buprenorfina" },
+       { "codigo": "1e", "nombre": "Pentazocina" },
+       { "codigo": "1f", "nombre": "Nalbufina" }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "AINES",
+      "submenus": [
+        { "codigo": "2a", "nombre": "Acido Acetilsalicilico" },
+        { "codigo": "2b", "nombre": "Paracetamol" },
+        { "codigo": "2c", "nombre": "Metamizol" },
+        { "codigo": "2d", "nombre": "Ibuprofeno" },
+        { "codigo": "2e", "nombre": "Ketorolaco" },
+        { "codigo": "2f", "nombre": "Naproxeno" },
+        { "codigo": "2g", "nombre": "Naproxeno, Paracetamol" },
+        { "codigo": "2h", "nombre": "Diclofenaco" },
+        { "codigo": "2i", "nombre": "Ketoprofeno" },
+        { "codigo": "2j", "nombre": "Indometacina" },
+        { "codigo": "2k", "nombre": "Piroxicanes" },
+        { "codigo": "2l", "nombre": "Coxibs" }
+        
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "CORTICOSTEROIDES",
+      "submenus": [
+       { "codigo": "3a", "nombre": "Hidrocortisona" },
+       { "codigo": "3b", "nombre": "Betametasona" },
+       { "codigo": "3c", "nombre": "Dexametasona" },
+       { "codigo": "3d", "nombre": "Prednisona" },
+       { "codigo": "3e", "nombre": "Barmicil" }
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "ANSIOLÍTICOS",
+      "submenus": [
+        { "codigo": "4a", "nombre": "Diazepam" },
+        { "codigo": "4b", "nombre": "Clordiazepóxido" },
+        { "codigo": "4c", "nombre": "Lorazepam" },
+        { "codigo": "4d", "nombre": "Oxazepam" },
+        { "codigo": "4e", "nombre": "Clonazepam" }
+      ]
+    },
+      {
+      "id": 5,
+      "nombre": "SEDANTES HIPNÓTICOS",
+      "submenus": [
+       { "codigo": "5a", "nombre": "Fenobarbital" },
+       { "codigo": "5b", "nombre": "Pentobarbital" },
+       { "codigo": "5c", "nombre": "Tiopental" }
+      ]
+    },
+      {
+      "id": 6,
+      "nombre": "ANTIDEPRESIVOS",
+      "submenus": [
+        { "codigo": "6a", "nombre": "Fenelzina" },
+        { "codigo": "6b", "nombre": "Imipramina" },
+        { "codigo": "6c", "nombre": "Amitriptilina" },
+        { "codigo": "6d", "nombre": "Amoxapina" },
+        { "codigo": "6e", "nombre": "Venlafaxina" },
+        { "codigo": "6f", "nombre": "Fluoxetina" },
+        { "codigo": "6g", "nombre": "Trazadona" },
+        { "codigo": "6h", "nombre": "Sertralina" }
+      ]
+    },
+      {
+      "id": 7,
+      "nombre": "ANTIPSICÓTICOS",
+      "submenus": [
+        { "codigo": "7a", "nombre": "Fenotiazinas: Clorpromazina" },
+        { "codigo": "7b", "nombre": "Bitiferonas: Halolperidol" }
+
+      ]
+    },
+      {
+      "id": 8,
+      "nombre": "ANTICONVULSIVOS",
+      "submenus": [
+        { "codigo": "8a", "nombre": "Etosuximida" },
+        { "codigo": "8b", "nombre": "Acido Valproico" },
+        { "codigo": "8c", "nombre": "Fenitoína" },
+        { "codigo": "8d", "nombre": "Carbamazepina" }
+
+      ]
+    },
+      {
+      "id": 9,
+      "nombre": "ANESTÉSICOS LOCALES",
+      "submenus": [
+        { "codigo": "9a", "nombre": "Proparacaína" },
+        { "codigo": "9b", "nombre": "Lidocaína" },
+        { "codigo": "9c", "nombre": "Bupivacaína" },
+        { "codigo": "9d", "nombre": "Mepivacaína" }
+      ]
+    },  {
+      "id": 10,
+      "nombre": "ANTISÉPTICOS TOPICOS",
+      "submenus": [
+        { "codigo": "10a", "nombre": "Providona Iodada" },
+        { "codigo": "10b", "nombre": "Hipoclorito Sódico" },
+        { "codigo": "10c", "nombre": "Benzetonio y Benzalconio" },
+        { "codigo": "10d", "nombre": "Peróxido de Hidrógeno" },
+        { "codigo": "10e", "nombre": "Clorhexidina" }
+      ]
+    },
+      {
+      "id": 11,
+      "nombre": "ANTISÉPTICOS ORALES",
+      "submenus": [
+        { "codigo": "11a", "nombre": "Nitrofurantoína" }
+      ]
+    },
+      {
+      "id": 12,
+      "nombre": "FLUORQUINOLONAS",
+      "submenus": [
+        { "codigo": "12a", "nombre": "Ácido Nalidixico" },
+        { "codigo": "12b", "nombre": "Ácido Pipemidico" },
+        { "codigo": "12c", "nombre": "Ciprofloxanino" },
+        { "codigo": "12d", "nombre": "Norfloxacino" },
+        { "codigo": "12e", "nombre": "Levofloxacino" },
+        { "codigo": "12f", "nombre": "Moxifloxacino" },
+        { "codigo": "12g", "nombre": "Gatifloxacino" }
+      ]
+    },
+      {
+      "id": 13,
+      "nombre": "PENICILINAS",
+      "submenus": [
+            { "codigo": "13a", "nombre": "Penicilina G Benzatinica" },
+            { "codigo": "13b", "nombre": "Penicilina V" },
+            { "codigo": "13c", "nombre": "Amoxicilina" },
+            { "codigo": "13d", "nombre": "Ampicilina" },
+            { "codigo": "13e", "nombre": "Dicloxacilina" },
+            { "codigo": "13f", "nombre": "Ticarcilina" }
+      ]
+    },  {
+      "id": 14,
+      "nombre": "CEFALOSPORINAS",
+      "submenus": [
+        { "codigo": "14a", "nombre": "Cefalotina" },
+        { "codigo": "14b", "nombre": "Cefoxitina" },
+        { "codigo": "14c", "nombre": "Cefalexina" },
+        { "codigo": "14d", "nombre": "Ceftriaxona" },
+        { "codigo": "14e", "nombre": "Cefotaxima" },
+        { "codigo": "14f", "nombre": "Cefepima" }
+      ]
+    },
+      {
+      "id": 15,
+      "nombre": "MACRÓLIDOS",
+      "submenus": [
+        { "codigo": "15a", "nombre": "Eritromicina" },
+        { "codigo": "15b", "nombre": "Claritromicina" },
+        { "codigo": "15c", "nombre": "Azitromicina" }
+      ]
+    },
+    {
+      "id": 16,
+      "nombre": "TETRACICLINAS",
+      "submenus": [
+        { "codigo": "16a", "nombre": "Tetraciclina" },
+        { "codigo": "16b", "nombre": "Doxiciclina" },
+        { "codigo": "16c", "nombre": "Minociclina" },
+        { "codigo": "16d", "nombre": "Tigeciclina" }
+      ]
+    },
+    {
+      "id": 17,
+      "nombre": "CARBAPENEMES",
+      "submenus": [
+       { "codigo": "17a", "nombre": "Imipenem" },
+       { "codigo": "17b", "nombre": "Meropenem" },
+       { "codigo": "17c", "nombre": "Ertapenem" },
+       { "codigo": "17d", "nombre": "Aztreonam" }
+      ]
+    },
+   
+
+
+
+
+
+    {
+      "id": 18,
+      "nombre": "AMINOGLUCÓSIDOS",
+      "submenus": [
+       { "codigo": "18a", "nombre": "Gentamicina" },
+       { "codigo": "18b", "nombre": "Amikacina" },
+       { "codigo": "18c", "nombre": "Netilmicina" },
+       { "codigo": "18d", "nombre": "Tobramicina" }
+      ]
+    },
+    {
+      "id": 19,
+      "nombre": "ANTIBIÓTICOS DIVERSOS",
+      "submenus": [
+       { "codigo": "19a", "nombre": "Acido Clavulánico + Amoxicilina" },
+       { "codigo": "19b", "nombre": "Trimetroprim + Sulfametoxazol" },
+       { "codigo": "19c", "nombre": "Cloranfenicol" },
+       { "codigo": "19d", "nombre": "Clindamicina" },
+       { "codigo": "19e", "nombre": "Lincomicina" },
+       { "codigo": "19f", "nombre": "Vancomicina" }
+      ]
+    },
+    {
+      "id": 20,
+      "nombre": "ANTIMICÓTICOS",
+      "submenus": [
+       { "codigo": "20a", "nombre": "Nistatina" },
+        { "codigo": "20b", "nombre": "Miconazol" },
+        { "codigo": "20c", "nombre": "Ketoconazol" },
+        { "codigo": "20d", "nombre": "Clotrimazol" },
+        { "codigo": "20e", "nombre": "Fluconazol" },
+        { "codigo": "20f", "nombre": "Caspofungina" },
+        { "codigo": "20g", "nombre": "Anidulafungina" },
+        { "codigo": "20h", "nombre": "Micafungina" },
+        { "codigo": "20i", "nombre": "Tonalftato" }
+
+      ]
+    },
+    {
+      "id": 21,
+      "nombre": "ANTIVIRALES",
+      "submenus": [
+       { "codigo": "21a", "nombre": "Zidovudina" },
+        { "codigo": "21b", "nombre": "Aciclovir" },
+        { "codigo": "21c", "nombre": "Rivabirina" },
+        { "codigo": "21d", "nombre": "Amantadina" }
+      ]
+    },
+    {
+      "id": 22,
+      "nombre": "ANTIPROTOZOARIOS",
+      "submenus": [
+       { "codigo": "22a", "nombre": "Metronidazol" }
+      ]
+    },
+    {
+      "id": 23,
+      "nombre": "ANTIPALÚDICOS",
+      "submenus": [
+       { "codigo": "23a", "nombre": "Quinina" },
+        { "codigo": "23b", "nombre": "Cloroquina" },
+        { "codigo": "23c", "nombre": "Primaquina" }
+      ]
+    },
+    {
+      "id": 24,
+      "nombre": "ANTIHELMÍNTICOS",
+      "submenus": [
+       { "codigo": "24a", "nombre": "Albendazol" },
+        { "codigo": "24b", "nombre": "Mebendazol" },
+        { "codigo": "24c", "nombre": "Praziquantel" }
+      ]
+    },
+    {
+      "id": 25,
+      "nombre": "ANTIFÍMICOS",
+      "submenus": [
+       { "codigo": "25a", "nombre": "DotBal" },
+        { "codigo": "25b", "nombre": "DotBal S" }
+      ]
+    },
+    {
+      "id": 26,
+      "nombre": "ANTIHIPERTENSIVOS",
+      "submenus": [
+       { "codigo": "26a", "nombre": "Metoprolol" },
+        { "codigo": "26b", "nombre": "Nifedipino" },
+        { "codigo": "26c", "nombre": "Verapamilo" },
+        { "codigo": "26d", "nombre": "Captopril" },
+        { "codigo": "26e", "nombre": "Candesartán" },
+        { "codigo": "26f", "nombre": "Losartán" },
+        { "codigo": "26g", "nombre": "Valsartán" }
+      ]
+    },
+    {
+      "id": 27,
+      "nombre": "DIURÉTICOS",
+      "submenus": [
+       { "codigo": "27a", "nombre": "Hidroclorotiazida" },
+        { "codigo": "27b", "nombre": "Clortalidona" },
+        { "codigo": "27c", "nombre": "Furosemida" },
+        { "codigo": "27d", "nombre": "Manitol" },
+        { "codigo": "27e", "nombre": "Espironolactona" }
+      ]
+    },
+    {
+      "id": 28,
+      "nombre": "HIPOGLUCEMIANTES",
+      "submenus": [
+       { "codigo": "28a", "nombre": "Metformina" },
+        { "codigo": "28b", "nombre": "Glibenclamida" },
+        { "codigo": "28c", "nombre": "Pioglitazona" }
+      ]
+    },
+    {
+      "id": 29,
+      "nombre": "INSULINAS",
+      "submenus": [
+       { "codigo": "29a", "nombre": "Acción ultra rápida" },
+        { "codigo": "29b", "nombre": "Insulin NPH" },
+        { "codigo": "29c", "nombre": "Insulina Glargina" }
+      ]
+    }
+
+
+  ]
+}

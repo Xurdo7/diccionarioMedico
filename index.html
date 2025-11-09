@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intro</title>
+  <link rel="stylesheet" href="css/estilos.css">
+  <style>
+    body {
+      margin: 0;
+      background-color: #000;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      overflow: hidden;
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    .intro-container {
+      position: relative;
+      text-align: center;
+      opacity: 1;
+      transition: opacity 1s ease;
+    }
+
+    .intro-container.fade-out {
+      opacity: 0;
+    }
+
+    .intro-container img {
+      width: 100%;
+      max-width: 700px;
+      height: auto;
+      border-radius: 20px;
+      box-shadow: 0 0 30px rgba(0,0,0,0.6);
+      animation: zoomIn 1.2s ease;
+    }
+
+    .boton-continuar {
+      position: absolute;
+      bottom: 30px;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 30px;
+      padding: 12px 24px;
+      font-size: 1.2em;
+      cursor: pointer;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+      transition: all 0.3s ease;
+      animation: fadeIn 2s ease;
+    }
+
+    .boton-continuar:hover {
+      background-color: #0056b3;
+      transform: translateX(-50%) scale(1.05);
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes zoomIn {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <div class="intro-container" id="intro">
+    <img src="imagenes/intro.png" alt="Intro del proyecto">
+    <button class="boton-continuar" onclick="irAlInicio()">Entrar</button>
+  </div>
+
+  <script>
+    function irAlInicio() {
+      const intro = document.getElementById('intro');
+      intro.classList.add('fade-out');
+      setTimeout(() => {
+        window.location.href = 'principal.html';
+      }, 1000); // Espera 1s a que termine la animación
+    }
+
+    // Si prefieres que cambie solo, activa esta línea:
+     setTimeout(irAlInicio, 4000);
+  </script>
+</body>
+</html>
